@@ -27,11 +27,11 @@
    ```
 
 3. **Configure the database connection**:
-   Edit the `src/config/db.php` file to include your database credentials:
+   Edit the `db.php` file to include your database credentials:
    ```php
    <?php
    $host = 'localhost';
-   $db   = 'student_registration';
+   $db   = 'lazarus_system';
    $user = 'your_username';
    $pass = 'your_password';
    $charset = 'utf8mb4';
